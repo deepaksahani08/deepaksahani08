@@ -22,6 +22,8 @@ Predicts which credit card customers are likely to leave, and who is worth conta
 - I tested the score for leakage. Without transaction and balance features, PR-AUC falls to 0.498, so low activity may be a result of leaving, not an early warning.
 - Includes SQL views, a recall check by gender, a FastAPI prediction endpoint, tests and CSVs for Power BI.
 
+![Left: transaction count and amount matter most to the churn model. Right: predicted churn closely matches actual churn on the test set.](images/churn-model-report.png)
+
 `Python` `SQL` `scikit-learn` `XGBoost` `FastAPI`
 
 ## AI applications
@@ -41,4 +43,4 @@ Predicts which credit card customers are likely to leave, and who is worth conta
 
 ## Get in touch
 
-Working on churn, retention or an AI app over your own data? Message me on [LinkedIn](https://www.linkedin.com/in/deepak-kumar008/).
+Hiring for data science or AI engineering, or building an AI app over your own data? Message me on [LinkedIn](https://www.linkedin.com/in/deepak-kumar008/).
