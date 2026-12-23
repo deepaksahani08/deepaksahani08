@@ -6,6 +6,13 @@ I build churn models, and I build the AI apps around the data: RAG chat, multi-a
 
 [LinkedIn](https://www.linkedin.com/in/deepak-kumar008/)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/churn-dark.svg">
+  <img src="images/churn-light.svg" width="100%" alt="Animation of my churn model on 2,026 test customers. It finds 313 of the 326 who left, with 97 false alarms and 13 missed.">
+</picture>
+
+*Every dot is a real test result from my churn model: one dot, one customer.*
+
 ## Data science
 
 ### Bank customer churn prediction
@@ -34,6 +41,13 @@ Predicts which credit card customers are likely to leave, and who is worth conta
 | [Multi-Agent Orchestration](https://github.com/deepaksahani08/multi-agent-orchestration) ([demo](https://multi-agent-orchestration-chi.vercel.app)) | A guardrail checks each request, then planner, research, analysis and report agents write a report you can export to PDF or DOCX. | LangGraph, LangChain, Gemini, FastAPI, Next.js |
 | [AI Voice Agent](https://github.com/deepaksahani08/Livekit_Ai_Voice_Agent) | A real-time voice assistant that listens and replies in Hindi. | LiveKit, Sarvam AI, Gemini, Next.js |
 | [NeoRag](https://github.com/deepaksahani08/NeoRag) | An agent that answers questions from biology textbooks. | CrewAI, LlamaIndex, ChromaDB |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/agents-dark.svg">
+  <img src="images/agents-light.svg" width="100%" alt="How the multi-agent app works: guardrail, planner, research, analysis, report, evaluation. Unsafe requests stop at the guardrail.">
+</picture>
+
+*How a request moves through the multi-agent app.*
 
 ## Tools I use
 
